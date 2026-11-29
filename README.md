@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @fabiojonathanarifin
-- 📫 reach me out on X or personal email: fabiojonathanarifin@gmail.com
+Had my first hello world in 2012. I like bacon :) 
 
 <!---
 fabiojonathanarifin/fabiojonathanarifin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
